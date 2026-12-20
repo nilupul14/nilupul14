@@ -1,62 +1,111 @@
-<!-- [![Header](https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/readme_header.png "Header")](https://martinheinz.dev/) -->
-
-<a href="https://images.ctfassets.net/hrltx12pl8hq/5596z2BCR9KmT1KeRBrOQa/4070fd4e2f1a13f71c2c46afeb18e41c/shutterstock_451077043-hero1.jpg" target="blank"><img align="center" src="https://res.cloudinary.com/practicaldev/image/fetch/s--iQD0AUXm--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://thepracticaldev.s3.amazonaws.com/i/3z7wq9086tel9k2k3rce.jpg" />
-
-<h1 align="left">Hello<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, folks!. I'm Nilupul Gamage</h1>
-<h3 align="center">A passionate JavaScript Full-Stack developer from Sri-Lanka.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nilupul14&label=Profile%20views&color=0e75b6&style=flat" alt="nilupul14" /> </p>
-
-- 🔭 I’m currently working at [Creative Software](www.creativesoftware.com)
-
-- 🌱 I’m graduted **Software Engineer from University of Kelaniya**
-
-- 🤝 I’m looking for help with **Web Projects.**
-
-- 👨‍💻 All of my details are available at [https://nilupulgamage.netlify.app/](https://nilupulgamage.netlify.app/)
-
-- 💬 Ask me about **Web and UI/UX.**
-
-- 📫 How to reach me **nilupulgamage14@gmail.com**
-
-- 🏀 Dribbble [https://dribbble.com/nildribbble](https://dribbble.com/nildribbble)
-
-## Connect with me
-<p align="left">
-<a href="https://www.linkedin.com/in/ng14/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nilupul" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="14276476" height="30" width="40" /></a>
-<a href="https://web.facebook.com/hi.nilupul/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nilupul" height="30" width="40" /></a>
-<a href="https://instagram.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nilupul" height="30" width="40" /></a>
-<a href="https://twitter.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nilupul" height="30" width="40" /></a>
-<a href="https://nilupulgamage.netlify.app/" target="blank"><img align="center" src="https://www.freepnglogos.com/uploads/logo-website-png/logo-website-file-globe-icon-svg-wikimedia-commons-21.png" alt="ngsite" height="30" width="30" /></a>
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Nilupul Gamage — Senior Full-Stack Software Engineer" width="100%" />
 </p>
-  
-## 🔧 Technologies & Tools
-![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Editor-IntelliJ_IDEA-informational?style=flat&logo=intellij-idea&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Editor-PyCharm-informational?style=flat&logo=pycharm-idea&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-ReactJS-informational?style=flat&logo=react&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-NodeJS-informational?style=flat&logo=nodejs&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-HTML-informational?style=flat&logo=html&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-SCSS-informational?style=flat&logo=scss&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=java&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-NodeJS-informational?style=flat&logo=nodejs&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-Spring-informational?style=flat&logo=spring&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Shell-Bash-informational?style=flat&logo=gnu-bash&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Tools-Oracle-informational?style=flat&logo=oracle&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Tools-MySQL-informational?style=flat&logo=mysql&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Tools-Figma-informational?style=flat&logo=figma&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Tools-adobeXD-informational?style=flat&logo=adobe-xd-shift&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Tools-adobePhotoshop-informational?style=flat&logo=photoshop-shift&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Cloud-Digital_Ocean-informational?style=flat&logo=digitalocean&logoColor=white&color=2bbc8a)
 
+<p align="center">
+  <img src="https://img.shields.io/badge/7%2B%20Years%20Experience-17365a?style=flat-square" alt="7+ years of experience" />
+  <img src="https://img.shields.io/badge/Creative%20Software-14532d?style=flat-square" alt="Creative Software" />
+  <img src="https://img.shields.io/badge/Sri%20Lanka-30363d?style=flat-square" alt="Sri Lanka" />
+</p>
 
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nilupul14&show_icons=true&locale=en&layout=compact" alt="nilupul14" /></p> -->
+## About Me
 
-<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nilupul14&show_icons=true&locale=en" alt="nilupul14" /></p> -->
+I'm a **Senior Full-Stack Software Engineer** from Sri Lanka with over 7 years of experience building web applications, enterprise integrations and scalable software solutions.
 
+I work at **[Creative Software](https://www.creativesoftware.com/)**, where I contribute to enterprise SaaS integrations. I hold a BSc (Hons) in Software Engineering from the University of Kelaniya (2018).
 
-<img align="" height='130px' src="https://github-readme-stats.vercel.app/api?username=nilupul14&hide_title=true&show_icons=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite" /><img align="" height='130px' src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilupul14&hide_title=true&layout=compact&bg_color=0,73FA79,73FDFF,7A81FF&theme=graywhite" />
+I'm expanding my expertise into applied AI engineering, combining my full-stack engineering background with LLM-powered applications, intelligent automation and software architecture.
+
+## Core Expertise
+
+<p align="center">
+  <img src="./assets/expertise-fullstack.svg" width="246" alt="Full-stack: React, TypeScript, Node.js, Java, REST APIs and testing" />
+  <img src="./assets/expertise-ai.svg" width="246" alt="Applied AI: currently learning Python, LLMs, RAG and agents" />
+  <img src="./assets/expertise-architecture.svg" width="246" alt="Architecture: system and API design, patterns and maintainability" />
+</p>
+
+## Technology Stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-172b42?style=flat&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-172b42?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-172b42?style=flat&logo=javascript&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-172b42?style=flat&logo=redux&logoColor=white) ![Material UI](https://img.shields.io/badge/Material%20UI-172b42?style=flat&logo=mui&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-172b42?style=flat&logo=html5&logoColor=white) ![SCSS](https://img.shields.io/badge/SCSS-172b42?style=flat&logo=sass&logoColor=white)
+
+**Backend & data**
+
+![Node.js](https://img.shields.io/badge/Node.js-172b42?style=flat&logo=nodedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-172b42?style=flat&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-172b42?style=flat&logo=spring&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-172b42?style=flat&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172b42?style=flat&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-172b42?style=flat&logo=supabase&logoColor=white)
+
+**Testing & developer tools**
+
+![Jest](https://img.shields.io/badge/Jest-172b42?style=flat&logo=jest&logoColor=white) ![React Testing Library](https://img.shields.io/badge/React%20Testing%20Library-172b42?style=flat&logo=testinglibrary&logoColor=white) ![Git](https://img.shields.io/badge/Git-172b42?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-172b42?style=flat&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-172b42?style=flat&logo=linux&logoColor=white) ![Webpack](https://img.shields.io/badge/Webpack-172b42?style=flat&logo=webpack&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-172b42?style=flat&logo=vercel&logoColor=white)
+
+**Applied AI — current learning**
+
+![Python](https://img.shields.io/badge/Python-172b42?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-172b42?style=flat&logo=fastapi&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-172b42?style=flat&logo=openai&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-172b42?style=flat&logo=anthropic&logoColor=white)
+
+LLM integration · RAG · Vector databases · Agent workflows · AI evaluation
+
+## Professional Experience
+
+### Senior Software Engineer · Creative Software
+**October 2021 – Present**
+
+My work includes enterprise application development, SaaS integrations, frontend architecture, API integration, code reviews and mentoring.
+
+Selected platforms I've contributed to through Oneflow integrations:
+
+**Microsoft ecosystem:** Dynamics 365 · Microsoft Word Add-in
+
+**Other platforms:** Lime CRM · HubSpot · Pipedrive · HiBob · FlexHRM · Monday.com · SuperOffice · TenantTech · Google add-ins
+
+Selected work includes product mapping, application setup flows and document version comparison.
+
+## Featured Projects
+
+<p align="center">
+  <img src="./assets/project-oneflow.svg" width="365" alt="Oneflow Enterprise Integrations — enterprise contract management and CRM integrations" />
+  <img src="./assets/project-pearson.svg" width="365" alt="Pearson — education technology, professional software engineering" />
+</p>
+<p align="center">
+  <img src="./assets/project-visit-ceylon.svg" width="365" alt="Visit Ceylon — travel-focused web application" />
+  <img src="./assets/project-research.svg" width="365" alt="University Research Portfolio System — academic software engineering project" />
+</p>
+
+Explore my work and background in my **[portfolio](https://nilupul-gamage-portfolio.vercel.app/)**.
+
+## Current Learning Focus
+
+- Building reliable LLM-powered applications with Python and FastAPI
+- Retrieval-Augmented Generation (RAG) and vector search
+- AI agents, tool calling and structured outputs
+- AI application evaluation and observability
+- AI-powered enterprise workflows and system architecture
+
+My next career focus is Applied AI Engineering and Forward Deployed Engineering, with a long-term interest in AI Solutions Architecture.
+
+## GitHub Activity
+
+[View my repositories](https://github.com/nilupul14?tab=repositories) · [GitHub contribution activity](https://github.com/nilupul14).
+
+<details>
+  <summary>GitHub statistics (public activity)</summary>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nilupul14&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
+      <img src="https://github-readme-stats.vercel.app/api?username=nilupul14&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="GitHub activity statistics for nilupul14" />
+    </picture>
+  </p>
+  <p>These public statistics may not reflect my professional work in private repositories.</p>
+</details>
+
+## Beyond Engineering
+
+Outside of software engineering, I enjoy travelling, hiking, camping, photography and videography.
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ng14/"><img src="https://img.shields.io/badge/LinkedIn-172b42?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://nilupul-gamage-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-172b42?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:nilupulgamage14@gmail.com"><img src="https://img.shields.io/badge/Email-172b42?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/nilupul14"><img src="https://img.shields.io/badge/GitHub-172b42?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
+</p>
