@@ -53,7 +53,7 @@ My work includes enterprise application development, SaaS integrations, frontend
 
 Selected platforms I've contributed to through Oneflow integrations:
 
-| Microsoft ecosystem | CRM & business platforms |
+| Microsoft ecosystem | Other business integrations |
 | :--- | :--- |
 | Microsoft Dynamics 365, Microsoft Word Add-in | Lime CRM, HubSpot, Pipedrive, HiBob, FlexHRM, Monday.com, SuperOffice, TenantTech, Google add-ins |
 
@@ -80,7 +80,7 @@ My next career focus is Applied AI Engineering and Forward Deployed Engineering,
 
 ## GitHub activity
 
-[Explore my repositories and contribution activity](https://github.com/nilupul14?tab=repositories).
+[View my repositories](https://github.com/nilupul14?tab=repositories) · [GitHub contribution activity](https://github.com/nilupul14).
 
 <details>
   <summary>GitHub statistics (public activity)</summary>
