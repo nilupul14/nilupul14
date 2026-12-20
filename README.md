@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://nilupul-gamage-portfolio.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/ng14/">LinkedIn</a> ·
-  <a href="mailto:nilupulgamage14@gmail.com">Email</a>
+  <img src="https://img.shields.io/badge/7%2B%20Years%20Experience-17365a?style=flat-square" alt="7+ years of experience" />
+  <img src="https://img.shields.io/badge/Creative%20Software-14532d?style=flat-square" alt="Creative Software" />
+  <img src="https://img.shields.io/badge/Sri%20Lanka-30363d?style=flat-square" alt="Sri Lanka" />
 </p>
 
-## About me
+## About Me
 
 I'm a **Senior Full-Stack Software Engineer** from Sri Lanka with over 7 years of experience building web applications, enterprise integrations and scalable software solutions.
 
@@ -16,15 +16,15 @@ I work at **[Creative Software](https://www.creativesoftware.com/)**, where I co
 
 I'm expanding my expertise into applied AI engineering, combining my full-stack engineering background with LLM-powered applications, intelligent automation and software architecture.
 
-## Core expertise
+## Core Expertise
 
-| Full-stack engineering | Applied AI — currently developing | System design & architecture |
-| :--- | :--- | :--- |
-| React, TypeScript, JavaScript | Python, FastAPI, LLM APIs | Frontend architecture |
-| Node.js, Java, REST APIs | RAG, vector databases | API design, design patterns |
-| Redux, testing, UI engineering | Tool calling, AI agents | Maintainability, scalable systems |
+<p align="center">
+  <img src="./assets/expertise-fullstack.svg" width="246" alt="Full-stack: React, TypeScript, Node.js, Java, REST APIs and testing" />
+  <img src="./assets/expertise-ai.svg" width="246" alt="Applied AI: currently learning Python, LLMs, RAG and agents" />
+  <img src="./assets/expertise-architecture.svg" width="246" alt="Architecture: system and API design, patterns and maintainability" />
+</p>
 
-## Technology stack
+## Technology Stack
 
 **Frontend**
 
@@ -44,7 +44,7 @@ I'm expanding my expertise into applied AI engineering, combining my full-stack 
 
 LLM integration · RAG · Vector databases · Agent workflows · AI evaluation
 
-## Professional experience
+## Professional Experience
 
 ### Senior Software Engineer · Creative Software
 **October 2021 – Present**
@@ -53,22 +53,26 @@ My work includes enterprise application development, SaaS integrations, frontend
 
 Selected platforms I've contributed to through Oneflow integrations:
 
-| Microsoft ecosystem | Other business integrations |
-| :--- | :--- |
-| Microsoft Dynamics 365, Microsoft Word Add-in | Lime CRM, HubSpot, Pipedrive, HiBob, FlexHRM, Monday.com, SuperOffice, TenantTech, Google add-ins |
+**Microsoft ecosystem:** Dynamics 365 · Microsoft Word Add-in
 
-## Selected projects
+**Other platforms:** Lime CRM · HubSpot · Pipedrive · HiBob · FlexHRM · Monday.com · SuperOffice · TenantTech · Google add-ins
 
-| Project | Overview |
-| :--- | :--- |
-| **Oneflow Enterprise Integrations** | Contract-management integrations across CRM and productivity platforms, including product mapping and document version comparison. |
-| **Pearson** | Software engineering experience in education technology. |
-| **Visit Ceylon** | Travel-focused web application project. |
-| **University Research Portfolio System** | Academic software engineering project. |
+Selected work includes product mapping, application setup flows and document version comparison.
+
+## Featured Projects
+
+<p align="center">
+  <img src="./assets/project-oneflow.svg" width="365" alt="Oneflow Enterprise Integrations — enterprise contract management and CRM integrations" />
+  <img src="./assets/project-pearson.svg" width="365" alt="Pearson — education technology, professional software engineering" />
+</p>
+<p align="center">
+  <img src="./assets/project-visit-ceylon.svg" width="365" alt="Visit Ceylon — travel-focused web application" />
+  <img src="./assets/project-research.svg" width="365" alt="University Research Portfolio System — academic software engineering project" />
+</p>
 
 Explore my work and background in my **[portfolio](https://nilupul-gamage-portfolio.vercel.app/)**.
 
-## Currently exploring
+## Current Learning Focus
 
 - Building reliable LLM-powered applications with Python and FastAPI
 - Retrieval-Augmented Generation (RAG) and vector search
@@ -78,7 +82,7 @@ Explore my work and background in my **[portfolio](https://nilupul-gamage-portfo
 
 My next career focus is Applied AI Engineering and Forward Deployed Engineering, with a long-term interest in AI Solutions Architecture.
 
-## GitHub activity
+## GitHub Activity
 
 [View my repositories](https://github.com/nilupul14?tab=repositories) · [GitHub contribution activity](https://github.com/nilupul14).
 
@@ -93,13 +97,15 @@ My next career focus is Applied AI Engineering and Forward Deployed Engineering,
   <p>These public statistics may not reflect my professional work in private repositories.</p>
 </details>
 
-## Beyond engineering
+## Beyond Engineering
 
 Outside of software engineering, I enjoy travelling, hiking, camping, photography and videography.
 
-## Let's connect
+## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-172b42?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ng14/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-172b42?style=flat-square&logo=vercel&logoColor=white)](https://nilupul-gamage-portfolio.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-172b42?style=flat-square&logo=gmail&logoColor=white)](mailto:nilupulgamage14@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-172b42?style=flat-square&logo=github&logoColor=white)](https://github.com/nilupul14)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ng14/"><img src="https://img.shields.io/badge/LinkedIn-172b42?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://nilupul-gamage-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-172b42?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:nilupulgamage14@gmail.com"><img src="https://img.shields.io/badge/Email-172b42?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/nilupul14"><img src="https://img.shields.io/badge/GitHub-172b42?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
+</p>
